@@ -129,17 +129,18 @@ uncertain environments.
   \item \lab{HaptLinX: Haptic-Enabled MR Telemanipulation Training (2025) [C4].} First prototype: a
         digital twin of a 6-DoF Kinova Gen3 Lite, controlled in MR on a Meta Quest 3S through hand
         tracking and mirrored in real time by the physical arm, with bHaptics glove and suit cues for
-        contact and alignment. Selected for the IEEE World Haptics 2025 Student Innovation Challenge.
+        contact and alignment. Main developer; led a five-member international team. Selected for the
+        IEEE World Haptics 2025 Student Innovation Challenge.
   \item \lab{MR Training Interface for Fine Telemanipulation (Lab Project, 2026 -- Present) [C1].}
         Built the training module of the unified MR interface and evaluated it in a twelve-participant
         $2\times2$ within-subject study against a 2D multi-view display under the same control mapping.
         MR raised performance (5.19 vs.\ 1.19 successful placements/trial) and learning rate
         ($+0.479$ placements/trial); vibrotactile cues cut self-collisions by 0.71 per trial but did not
         accelerate learning.
-  \item \lab{Unified MR Interface from Training to Execution (In Progress; Master's Research from Sep.\ 2027).}
+  \item \lab{Unified MR Interface from Training to Execution (Master's Research from Sep.\ 2027; System Development Underway).}
         Extending the same MR interface and hand-based control from virtual training to teleoperation of
-        the physical robot through its digital twin, with the robot workspace synchronised through RGB-D
-        object reconstruction and pose tracking (NVIDIA FoundationPose), to measure how skills transfer
+        the physical robot through its digital twin, with the robot workspace synchronised through
+        single-image object reconstruction (SAM 3D) and RGB-D 6D pose tracking (NVIDIA FoundationPose), to measure how skills transfer
         to real execution.
   \item \lab{Escapement-Like Kinesthetic Rendering for a Virtual Piano [C2].} Designed a
         displacement-dependent controller that renders a piano key's let-off through a passive wearable
@@ -207,8 +208,8 @@ South Korea --- \textit{HaptLinX} (Jul.\ 2025).
 
 \entry{AirKeys}{, KUAS Cornerstone Project}{2025 -- 2026}
 \begin{itemize}
-  \item Self-initiated virtual piano: a VR version with hand tracking (2025), extended to MR with AI
-        features and haptic feedback (2026); the origin of the haptic rendering work in [C2].
+  \item Self-initiated virtual piano: a VR version with hand tracking (2025), extended to MR with haptic
+        feedback and an LLM that returns any song's notes as structured JSON for the piano to play (2026); the origin of the haptic rendering work in [C2].
 \end{itemize}
 
 \entry{Mobile Robots}{, Mechatronics Laboratory}{2025 -- 2026}
@@ -230,8 +231,8 @@ Student Association Japan (PSAJ), online (Mar.\ 2026).
 % --- Skills -----------------------------------------------------------------------------
 \section{Skills}
 
-\lab{XR and Haptics} Unity (C\#) with OpenXR on Meta Quest 3S (VR and MR), digital twins, hand tracking, inverse kinematics,
-bHaptics TactSuit Pro / TactGlove DK2, sigma.7, Dexmo.\\
+\lab{XR and Haptics} Unity (C\#) with OpenXR on Meta Quest 3S (VR and MR), digital twins, hand tracking (Meta Quest,
+Leap Motion Controller 2), inverse kinematics, bHaptics TactSuit Pro / TactGlove DK2 / TactSleeve, sigma.7, Dexmo.\\
 \lab{Robotics} Kinova Gen3 Lite, teleoperation, ROS 2, URDF, NVIDIA Isaac Sim, computer vision, mobile robot
 navigation, embedded systems (Arduino, ESP32, STM32, Raspberry Pi, Jetson Nano).\\
 \lab{Research Methods} Within-subject experiment design, user studies, statistical analysis, \LaTeX.\\

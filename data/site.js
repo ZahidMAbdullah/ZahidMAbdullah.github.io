@@ -78,15 +78,15 @@ const SITE = {
     {
       name: "Unified MR Interface from Training to Execution",
       years: "2026 – present",
-      description: "Extending the same interface and hand-based control from virtual training to the physical robot, with the remote workspace kept in sync through RGB-D object reconstruction and pose tracking (NVIDIA FoundationPose), to measure how skills transfer to real execution. This continues as my Master’s research from September 2027.",
-      description_ja: "同じインターフェースと手による操作を、仮想環境での訓練から実機ロボットの操作へと拡張しています。RGB-Dによる物体再構成と姿勢追跡（NVIDIA FoundationPose）で遠隔地の作業空間を同期し、訓練で得た技能が実作業にどの程度転移するかを評価します。2027年9月からは修士研究として継続します。",
+      description: "Extending the same interface and hand-based control from virtual training to the physical robot, with the remote workspace kept in sync through single-image object reconstruction (SAM 3D) and RGB-D 6D pose tracking (NVIDIA FoundationPose), to measure how skills transfer to real execution. This is my Master’s research from September 2027; system development is already underway.",
+      description_ja: "同じインターフェースと手による操作を、仮想環境での訓練から実機ロボットの操作へと拡張しています。単一画像からの物体再構成（SAM 3D）とRGB-Dによる6次元姿勢追跡（NVIDIA FoundationPose）で遠隔地の作業空間を同期し、訓練で得た技能が実作業にどの程度転移するかを評価します。2027年9月からの修士研究のテーマであり、システム開発はすでに始めています。",
       links: [],
     },
     {
       name: "HaptLinX",
       years: "2025",
-      description: "First prototype of my mixed-reality telemanipulation training system, selected for the IEEE World Haptics 2025 Student Innovation Challenge. Hand tracking on a Meta Quest 3S drives a digital twin of a Kinova Gen3 Lite that the real arm mirrors, while a haptic glove and suit render contact and alignment cues.",
-      description_ja: "MR遠隔操作訓練システムの最初のプロトタイプで、IEEE World Haptics 2025 Student Innovation Challengeに選出されました。Meta Quest 3Sのハンドトラッキングで Kinova Gen3 Lite のデジタルツインを操作すると実機がその動きに追従し、触覚グローブとスーツが接触や位置合わせの手がかりを提示します。",
+      description: "First prototype of my mixed-reality telemanipulation training system, selected for the IEEE World Haptics 2025 Student Innovation Challenge. Hand tracking on a Meta Quest 3S drives a digital twin of a Kinova Gen3 Lite that the real arm mirrors, while a haptic glove and suit render contact and alignment cues. I was the main developer and led a five-member international team.",
+      description_ja: "MR遠隔操作訓練システムの最初のプロトタイプで、IEEE World Haptics 2025 Student Innovation Challengeに選出されました。Meta Quest 3Sのハンドトラッキングで Kinova Gen3 Lite のデジタルツインを操作すると実機がその動きに追従し、触覚グローブとスーツが接触や位置合わせの手がかりを提示します。主な開発者として、5名の国際チームを率いました。",
       links: [{ label: "Poster", url: "assets/posters/zahid-2025-whc-sic-haptlinx-poster.jpg" }],
     },
     {
@@ -123,8 +123,8 @@ const SITE = {
     {
       name: "AirKeys",
       years: "2025 – 2026",
-      description: "Self-initiated virtual piano: a VR version with hand tracking (2025), extended to mixed reality with AI features and haptic feedback (2026). It led to my escapement-rendering work.",
-      description_ja: "自主的に始めた仮想ピアノ。2025年にハンドトラッキングを用いたVR版を制作し、2026年にはAI機能と触覚フィードバックを備えたMR版へ発展させました。後の、鍵盤の感触を再現する研究のきっかけとなりました。",
+      description: "Self-initiated virtual piano: a VR version with hand tracking (2025), extended to mixed reality with haptic feedback and an LLM that returns any song’s notes as structured JSON for the piano to play (2026). It led to my escapement-rendering work.",
+      description_ja: "自主的に始めた仮想ピアノ。2025年にハンドトラッキングを用いたVR版を制作し、2026年には触覚フィードバックと、任意の曲の音符を構造化JSONとして返すLLMを備えたMR版へ発展させました。後の、鍵盤の感触を再現する研究のきっかけとなりました。",
       links: [],
     },
     {
